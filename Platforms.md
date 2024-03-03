@@ -1,0 +1,1 @@
+json_cpp should work on any platform; it's only requirement is a C++17 compatible compiler, as it make heavy use of the C++11 and C++17 move semantics, and variadic templates.
