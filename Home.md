@@ -4,4 +4,4 @@ json_cpp is a lightweight JSON library for exporting data in JSON format from C+
 
 **Wiki**
 ---
-Browse wiki sections from list of pages on right side.
+Browse wiki sections from sidebar.
