@@ -4,4 +4,4 @@ Code was some-what out-dated and it was updated by [Daniel Giritzer](https://git
 Where nbsdx's work in my opinion provided one of the best (simple) json libraries for C++, Daniel's work improved it
 by adding documentation and use cases along with other modernisation.
 
-Previous version of this project is archived [here](https://github.com/oskarirauta/SimpleJSON) - I eventually decided to not maintain that repository anymore due to naming standardisation on my other libraries without wanting to rename project since it's still in use with that repository name, that repository is now archived.
+Previous version of this project is archived to branch v1 of this same repository [here](../tree/v1) - Some time ago I decided to not maintain that version anymore and eventually this newer version ended up with same decision.
