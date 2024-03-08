@@ -5,3 +5,5 @@ Where nbsdx's work in my opinion provided one of the best (simple) json librarie
 by adding documentation and use cases along with other modernisation.
 
 Previous version of this project is archived to branch v1 of this same repository [here](../tree/v1) - Some time ago I decided to not maintain that version anymore and eventually this newer version ended up with same decision.
+
+Before I archived this repository, I renamed it from json_cpp back to SimpleJSON as I started a [new project](https://github.com/oskarirauta/json_cpp) for handling json in C++, which I wanted to carry this name, but since it isn't fork of anything, I wanted to separate it from this repository for accuracy.
